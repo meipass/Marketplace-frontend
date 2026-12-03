@@ -1,9 +1,11 @@
 export type Product = {
-    id: number
+  id: number;
 
-    title: string
-    description: string
+  title: string;
+  description: string;
 
-    price: number
-    stock: number
-}
+  price: number;
+  stock: number;
+
+  image: string;
+};
