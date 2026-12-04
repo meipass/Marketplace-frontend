@@ -1,0 +1,108 @@
+:root,
+[data-theme="arctic"] {
+  color-scheme: light;
+
+  --background: #f4f7fb;
+  --surface: #ffffff;
+  --surface-secondary: #eaf0f7;
+  --surface-hover: #f0f5fa;
+  --surface-active: #e5edf6;
+
+  --foreground: #17263b;
+  --muted: #64758b;
+  --muted-foreground: #8998aa;
+
+  --border: #e1e8f0;
+  --border-strong: #c8d5e3;
+
+  --primary: #3478b9;
+  --primary-hover: #28669f;
+  --primary-active: #205782;
+  --primary-foreground: #ffffff;
+  --primary-soft: #e8f1fa;
+
+  --secondary: #426b96;
+  --secondary-foreground: #ffffff;
+
+  --success: #269b80;
+  --success-soft: #e5f5f0;
+  --warning: #d99a45;
+  --warning-soft: #fff3df;
+  --danger: #d85d68;
+  --danger-soft: #fceaec;
+
+  --focus-ring: #75a9d7;
+  --overlay: rgb(17 29 50 / 45%);
+}
+
+[data-theme="midnight"] {
+  color-scheme: dark;
+
+  --background: #101927;
+  --surface: #182538;
+  --surface-secondary: #202f44;
+  --surface-hover: #25364c;
+  --surface-active: #2b405a;
+
+  --foreground: #e9f0f8;
+  --muted: #a0b1c5;
+  --muted-foreground: #778ba3;
+
+  --border: #2a3b50;
+  --border-strong: #405671;
+
+  --primary: #70a9dd;
+  --primary-hover: #8abbe8;
+  --primary-active: #a4cbef;
+  --primary-foreground: #102033;
+  --primary-soft: #223c56;
+
+  --secondary: #9ab8d8;
+  --secondary-foreground: #142338;
+
+  --success: #54c4a0;
+  --success-soft: #1d403a;
+  --warning: #e8b568;
+  --warning-soft: #463722;
+  --danger: #ef8490;
+  --danger-soft: #482a35;
+
+  --focus-ring: #8abbe8;
+  --overlay: rgb(0 0 0 / 65%);
+}
+
+[data-theme="frost"] {
+  color-scheme: light;
+
+  --background: #edf5fc;
+  --surface: #f9fcff;
+  --surface-secondary: #dfecf8;
+  --surface-hover: #e9f3fc;
+  --surface-active: #d9e9f7;
+
+  --foreground: #18334f;
+  --muted: #5d7894;
+  --muted-foreground: #829bb3;
+
+  --border: #d3e3f1;
+  --border-strong: #b5cce0;
+
+  --primary: #286faf;
+  --primary-hover: #205d96;
+  --primary-active: #194c7c;
+  --primary-foreground: #ffffff;
+  --primary-soft: #dcecf9;
+
+  --secondary: #527fa9;
+  --secondary-foreground: #ffffff;
+
+  --success: #278d78;
+  --success-soft: #ddf3ec;
+  --warning: #c78c3b;
+  --warning-soft: #fff0d7;
+  --danger: #c95466;
+  --danger-soft: #fbe6ea;
+
+  --focus-ring: #65a1d4;
+  --overlay: rgb(17 45 72 / 40%);
+}
